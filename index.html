@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Stock Analyzer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Stock Analyzer</h1>
+            <p>Real-time ML Insights Powered by Gemini</p>
+        </header>
+
+        <div class="search-section">
+            <input type="text" id="stockSymbol" placeholder="Enter Stock Symbol (e.g., AAPL, TSLA)" />
+            <button id="analyzeBtn">Analyze Stock</button>
+        </div>
+
+        <div class="suggestions">
+            <p>Try these:</p>
+            <div class="pills">
+                <button class="pill" data-symbol="AAPL">Apple (AAPL)</button>
+                <button class="pill" data-symbol="MSFT">Microsoft (MSFT)</button>
+                <button class="pill" data-symbol="NVDA">NVIDIA (NVDA)</button>
+                <button class="pill" data-symbol="TSLA">Tesla (TSLA)</button>
+                <button class="pill" data-symbol="AMZN">Amazon (AMZN)</button>
+                <button class="pill" data-symbol="GOOGL">Alphabet (GOOGL)</button>
+                <button class="pill" data-symbol="META">Meta (META)</button>
+                <button class="pill" data-symbol="AMD">AMD (AMD)</button>
+                <button class="pill" data-symbol="NFLX">Netflix (NFLX)</button>
+                <button class="pill" data-symbol="DIS">Disney (DIS)</button>
+                <button class="pill" data-symbol="SOFI">SoFi (SOFI)</button>
+                <button class="pill" data-symbol="PLTR">Palantir (PLTR)</button>
+                <button class="pill" data-symbol="NIO">NIO (NIO)</button>
+                <button class="pill" data-symbol="PLUG">Plug Power (PLUG)</button>
+                <button class="pill" data-symbol="AMC">AMC Theatres (AMC)</button>
+            </div>
+        </div>
+
+        <div id="loading" class="hidden">
+            <div class="loader-spinner"></div>
+            <p>Gathering 1-month market history and executing ML insights...</p>
+        </div>
+
+        <div id="result" class="hidden">
+            <div class="card">
+                <h2>Real-Time Data: <span id="resSymbol"></span></h2>
+                <p><strong>Current Price:</strong> $<span id="resPrice"></span></p>
+                <div class="historical-box">
+                    <h3>Recent 5-Day Data</h3>
+                    <pre id="resHistory"></pre>
+                </div>
+            </div>
+            <div class="card">
+                <h2>AI/ML Target Recommendation (Gemini)</h2>
+                <div class="advice-box">
+                    <div class="advice-header">
+                        <h3>Action: <span id="resAction"></span></h3>
+                        <p><strong>Target Sell Price:</strong> <span id="resTarget"></span></p>
+                        <p><strong>Timeframe:</strong> <span id="resTimeframe"></span></p>
+                    </div>
+                    <div class="advice-body">
+                        <p><strong>Reasoning:</strong> <span id="resReasoning"></span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="error" class="hidden error-msg"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
