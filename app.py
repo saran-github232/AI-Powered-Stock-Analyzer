@@ -21,14 +21,15 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Configure Gemini API key from environment variable (now securely from .env)
 api_key = os.environ.get("GEMINI_API_KEY")
-if not api_key:
-    raise RuntimeError("GEMINI_API_KEY is not set in the environment or .env file")
-genai.configure(api_key=api_key)
+if api_key:
+    genai.configure(api_key=api_key)
 
 @app.get("/api/analyze")
 def analyze_stock(symbol: str):
+    if not os.environ.get("GEMINI_API_KEY"):
+        raise HTTPException(status_code=500, detail="GEMINI_API_KEY is not set in Vercel Environment Variables. Please add it in your Vercel Project Settings.")
+        
     symbol = symbol.upper()
     try:
         # 1. Fetch real-time data and historical data using yfinance

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>AI-Powered Stock Analyzer - Presentation</title>
+
+    <!-- Reveal.js core CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.6.1/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.6.1/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.6.1/theme/black.min.css" id="theme">
+    
+    <!-- Code syntax highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.6.1/plugin/highlight/monokai.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS for Vibrant & Motionful Design -->
+    <style>
+        :root {
+            --primary: #00f2fe;
+            --secondary: #4facfe;
+            --accent: #ff0844;
+            --bg-color: #0b0c10;
+        }
+
+        .reveal {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at center, #1b2735 0%, #090a0f 100%);
+        }
+
+        /* Titles styling */
+        .reveal h1, .reveal h2, .reveal h3 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            text-transform: none;
+            background: -webkit-linear-gradient(45deg, #00f2fe, #4facfe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0px 0px 8px rgba(0, 242, 254, 0.4));
+            margin-bottom: 30px;
+        }
+        
+        .reveal h1 { font-size: 3.5em; }
+        .reveal h2 { font-size: 2.5em; }
+
+        .reveal p, .reveal li {
+            color: #d1d5db;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        /* Glassmorphism Cards */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px 0 rgba(0, 242, 254, 0.2);
+            border: 1px solid rgba(0, 242, 254, 0.3);
+        }
+
+        /* Code block styling */
+        .reveal pre {
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            width: 100%;
+            margin: 20px auto;
+        }
+        
+        .reveal pre code {
+            font-family: 'JetBrains Mono', monospace;
+            padding: 20px;
+            font-size: 1.1em;
+            line-height: 1.4;
+        }
+
+        .highlight-text {
+            color: #ff0844;
+            font-weight: 600;
+            text-shadow: 0 0 10px rgba(255, 8, 68, 0.4);
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .tech-pill {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 10px;
+            background: linear-gradient(135deg, rgba(0, 242, 254, 0.1), rgba(79, 172, 254, 0.1));
+            border: 1px solid var(--primary);
+            border-radius: 50px;
+            font-size: 0.9em;
+            color: white;
+            font-weight: 600;
+            text-shadow: 0 0 5px var(--primary);
+        }
+
+        /* Custom alignment utilities */
+        .perfect-center {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+
+        .text-left { text-align: left; }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Slide 1: Title -->
+            <section data-transition="zoom" class="perfect-center">
+                <div class="glass-card">
+                    <h1>AI-Powered Stock Analyzer</h1>
+                    <h3>Quantitative Analysis Meets Generative AI</h3>
+                    <p style="margin-top: 40px; font-size: 1.2em;">An Immersive, Real-Time Market Intelligence Bot</p>
+                    <div style="margin-top: 30px;">
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">FastAPI</span>
+                        <span class="tech-pill">Gemini AI</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 2: Introduction -->
+            <section data-transition="convex">
+                <h2>1. Introduction</h2>
+                <div class="glass-card text-left">
+                    <p>The <span class="highlight-text">AI Stock Analyzer</span> is a modern web application designed to give immediate, data-driven financial insights.</p>
+                    <ul>
+                        <li class="fragment fade-up">Replaces generic stock charts with <strong>Actionable Intelligence</strong>.</li>
+                        <li class="fragment fade-up">Operates like a seasoned <span class="highlight-text">Quantitative Analyst</span>.</li>
+                        <li class="fragment fade-up">Beautiful, interactive, and ultra-fast user interface.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Slide 3: Core Features -->
+            <section data-transition="slide">
+                <h2>2. Core Features</h2>
+                <div class="grid-container">
+                    <div class="glass-card fragment fade-right">
+                        <h4 style="color: var(--primary);">Real-Time Data</h4>
+                        <p style="font-size: 0.8em;">Uses Yahoo Finance to pull exact historical data, calculating current price, moving averages, and return percentages instantly.</p>
+                    </div>
+                    <div class="glass-card fragment fade-left">
+                        <h4 style="color: var(--primary);">AI Actionable Advice</h4>
+                        <p style="font-size: 0.8em;">Prompts the Google Gemini 2.5 Flash model with raw ML data to generate strict BUY/SELL/HOLD recommendations.</p>
+                    </div>
+                </div>
+                <div class="glass-card fragment fade-up" style="margin-top: 30px;">
+                    <h4 style="color: var(--primary);">Premium UX/UI</h4>
+                    <p style="font-size: 0.8em;">A futuristic, glassmorphic frontend utilizing modern CSS variables, responsive grids, and neon aesthetics.</p>
+                </div>
+            </section>
+
+            <!-- Slide 4: Tech Stack -->
+            <section data-transition="concave">
+                <h2>3. The Tech Stack</h2>
+                <div class="glass-card">
+                    <ul style="list-style: none; padding: 0;">
+                        <li class="fragment fade-in-then-semi-out" style="margin: 15px 0;">🌐 <strong>Frontend:</strong> HTML5, CSS3 (Glassmorphism), Vanilla ES6 JavaScript.</li>
+                        <li class="fragment fade-in-then-semi-out" style="margin: 15px 0;">⚙️ <strong>Backend:</strong> Python, FastAPI (Highly performant API architecture).</li>
+                        <li class="fragment fade-in-then-semi-out" style="margin: 15px 0;">📊 <strong>Data Layer:</strong> <code>yfinance</code> and <code>pandas</code> for data-frame calculations.</li>
+                        <li class="fragment fade-in-then-semi-out" style="margin: 15px 0;">🧠 <strong>Intelligence Layer:</strong> Google <code>generativeai</code> API (Gemini Model).</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Slide 5: Architecture Flow -->
+            <section data-transition="slide">
+                <h2>4. Architecture Flow</h2>
+                <div class="glass-card perfect-center">
+                    <p>How a single click journeys through the system:</p>
+                    <ol style="font-size: 0.9em; text-align: left; margin-left: 20px;">
+                        <li class="fragment highlight-current-blue">User clicks a stock pill (e.g., AAPL) on the <strong>Frontend</strong>.</li>
+                        <li class="fragment highlight-current-blue">JS <code>fetch()</code> sends a request to the <strong>FastAPI Backend</strong>.</li>
+                        <li class="fragment highlight-current-blue">Backend uses <code>yfinance</code> to download 1 month of tick data.</li>
+                        <li class="fragment highlight-current-blue">Backend calculates <strong>10-Day SMA</strong> and constructs a prompt.</li>
+                        <li class="fragment highlight-current-blue">Prompt is sent to <strong>Gemini AI</strong>. AI replies with a JSON decision.</li>
+                        <li class="fragment highlight-current-blue">Actionable JSON is rendered dynamically in the UI.</li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Slide 6: Code Focus - Data Fetching -->
+            <section data-auto-animate>
+                <h2>5. Code Deep-Dive: Data Routing</h2>
+                <p>Extracting market truth using Python & Pandas.</p>
+                <pre data-id="code-anim"><code class="python" data-trim data-line-numbers="1-2|4,6|7-9">
+stock = yf.Ticker(symbol)
+hist = stock.history(period="1mo")
+
+if not hist.empty:
+    # Calculate 10-day Simple Moving Average (SMA)
+    hist['SMA_10'] = hist['Close'].rolling(window=10).mean()
+    # Calculate daily returns
+    hist['Daily_Return_%'] = hist['Close'].pct_change() * 100
+                </code></pre>
+                <p class="fragment text-left" style="font-size:0.7em;"><em>We generate technical indicators internally before the AI ever sees the data, acting as a true algorithmic pre-processor.</em></p>
+            </section>
+
+            <!-- Slide 7: Code Focus - AI Prompting -->
+            <section data-auto-animate>
+                <h2>6. Code Deep-Dive: AI Brain</h2>
+                <p>Constraining LLMs into structured JSON outputs.</p>
+                <div class="glass-card text-left" style="padding:20px;">
+                    <pre data-id="code-anim2" style="margin: 0; box-shadow: none;"><code class="python" data-trim data-line-numbers="1-4|6-10">
+prompt = f"""
+Act as an expert Quantitative Analyst trading bot.
+Here is the recent 5-day historical data:
+{historical_summary}
+
+You MUST respond in valid JSON format ONLY with:
+{{
+    "action": "BUY/HOLD/SELL",
+    "target_sell_price": "...",
+    "reasoning": "..."
+}}"""
+                    </code></pre>
+                </div>
+            </section>
+
+            <!-- Slide 8: Code Focus - Frontend Integration -->
+            <section data-transition="slide">
+                <h2>7. Code Deep-Dive: UI Magic</h2>
+                <p style="font-size: 0.8em;">Vanilla JS effortlessly handles our API JSON response.</p>
+                <pre><code class="javascript" data-trim data-line-numbers="2-4|6-8">
+async function fetchStockData(symbol) {
+    // Elegant API Call
+    const res = await fetch(`http://127.0.0.1:8000/api/analyze?symbol=${symbol}`);
+    const data = await res.json();
+    
+    // UI Binding
+    document.getElementById('action-badge').textContent = data.advice.action;
+    document.getElementById('reasoning').textContent = data.advice.reasoning;
+}
+                </code></pre>
+            </section>
+
+            <!-- Slide 9: Impact & Learning -->
+            <section data-transition="zoom">
+                <h2>8. Project Impact</h2>
+                <div class="grid-container">
+                    <div class="glass-card">
+                        <h4 style="color: #ff0844;">Why it matters?</h4>
+                        <p style="font-size: 0.75em;">This project bridges the gap between structured mathematical data visualization and unpredictable natural language reasoning, resulting in accessible finance.</p>
+                    </div>
+                    <div class="glass-card">
+                        <h4 style="color: #00f2fe;">Key Takeaways</h4>
+                        <ul style="font-size: 0.75em;">
+                            <li>FastAPI is incredibly fast for ML microservices.</li>
+                            <li>Prompt Engineering is as important as code logic.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 10: Conclusion -->
+            <section data-transition="fade" class="perfect-center">
+                <div class="glass-card">
+                    <h1>Thank You</h1>
+                    <h3 style="color: #d1d5db; background: none; -webkit-text-fill-color: initial;">Any Questions?</h3>
+                    <p style="font-size: 1em; margin-top: 30px;">
+                        <span class="highlight-text">Future Scope:</span> User Portfolios, Deep Learning prediction models, and live web-socket data streaming.
+                    </p>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Reveal.js scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.6.1/reveal.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.6.1/plugin/highlight/highlight.min.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            transition: 'slide',
+            backgroundTransition: 'zoom',
+            calc: true,
+            plugins: [ RevealHighlight ]
+        });
+    </script>
+</body>
+</html>

@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
         loadingDiv.classList.remove('hidden');
 
         try {
-            const response = await fetch(`http://127.0.0.1:8000/api/analyze?symbol=${symbol}`);
+            const response = await fetch(`/api/analyze?symbol=${symbol}`);
             const data = await response.json();
 
             if (!response.ok) {
