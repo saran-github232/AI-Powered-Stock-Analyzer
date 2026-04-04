@@ -8,6 +8,26 @@
     {
       "src": "index.html",
       "use": "@vercel/static"
+    },
+    {
+      "src": "presentation.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "style.css",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "app.js",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "bg.png",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "back.png",
+      "use": "@vercel/static"
     }
   ],
   "rewrites": [
